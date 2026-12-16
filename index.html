@@ -452,7 +452,7 @@ dialog::backdrop { background: rgba(27,27,31,.45); }
 .photo-foot .date { color: var(--muted); }
 .photo-name { font-size: 1.3rem; font-weight: 700; }
 .photo-name-input {
-    flex: 1 1 160px;
+    flex: 1 1 260px;
     min-width: 0;
     font: inherit;
     font-size: 1.1rem;
@@ -493,6 +493,9 @@ dialog::backdrop { background: rgba(27,27,31,.45); }
     .ideas .section-title, .products-head .section-title { font-size: 1.5rem; }
     /* Datum v svojo vrstico, da gumba Izbriši in Zapri ostaneta skupaj */
     .photo-foot .date { flex-basis: 100%; }
+    /* Ime čez celo širino okna, da je dovolj prostora za pisanje */
+    .photo-name-input { flex-basis: 100%; font-size: 1.2rem; padding: 12px 18px; }
+    .photo-foot .save { flex: 1; padding: 12px 18px; }
 }
 </style>
 </head>
@@ -564,7 +567,7 @@ dialog::backdrop { background: rgba(27,27,31,.45); }
     <div class="photo-big"><img id="photo-img" alt="Izdelek"></div>
     <div class="photo-foot">
         <span class="photo-name" id="photo-name"></span>
-        <input type="text" class="photo-name-input" id="photo-name-input" maxlength="60" placeholder="Ime izdelka, npr. Drevesna hišica">
+        <input type="text" class="photo-name-input" id="photo-name-input" maxlength="60" placeholder="Ime izdelka, npr. Hišica">
         <button type="button" class="save" id="photo-save">Shrani ime</button>
         <span class="date" id="photo-date"></span>
         <button type="button" class="del" id="photo-del">Izbriši</button>
